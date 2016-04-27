@@ -2,7 +2,7 @@
 
 Qosmic is graphical interface that can be used to create, edit, and render [flam3](http://flam3.com/) fractal images. Fractal images created with this application can be used to contribute new artwork to the [electricsheep](http://www.electricsheep.org/) distributed computing platform.
 
-[![](https://raw.githubusercontent.com/bitsed/qosmic.wiki/master/images/qosmic-1.5.0-screen0-thumb.jpg)](https://raw.githubusercontent.com/bitsed/qosmic.wiki/master/images/qosmic-1.5.0-screen0.jpg)
+[![](https://github.com/bitsed/qosmic/wiki/images/qosmic-1.5.0-screen0-thumb.jpg)](https://github.com/bitsed/qosmic/wiki/images/qosmic-1.5.0-screen0.jpg)
 
 
 ### Links
